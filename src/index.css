@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* KIRI·TERMINAL dark palette (per dashboard spec) */
+    --background: 220 29% 6%; /* #0B0E14 obsidian */
+    --foreground: 222 26% 93%; /* #E6EAF2 */
+    --card: 220 27% 11%; /* #141923 */
+    --card-foreground: 222 26% 93%;
+    --popover: 220 27% 11%;
+    --popover-foreground: 222 26% 93%;
+    --primary: 199 93% 60%; /* #38BDF8 cyan */
+    --primary-foreground: 220 29% 6%;
+    --secondary: 223 29% 16%; /* #1E2636 */
+    --secondary-foreground: 222 26% 93%;
+    --muted: 223 29% 16%;
+    --muted-foreground: 222 13% 60%; /* #8B94A7 */
+    --accent: 223 29% 16%;
+    --accent-foreground: 199 93% 60%;
+    --destructive: 0 100% 66%; /* #FF5252 coral red */
+    --destructive-foreground: 222 26% 93%;
+    --border: 223 29% 16%;
+    --input: 223 29% 16%;
+    --ring: 199 93% 60%;
+    --radius: 0.375rem;
+    --sidebar-background: 220 27% 11%;
+    --sidebar-foreground: 222 26% 93%;
+    --sidebar-primary: 199 93% 60%;
+    --sidebar-primary-foreground: 220 29% 6%;
+    --sidebar-accent: 223 29% 16%;
+    --sidebar-accent-foreground: 222 26% 93%;
+    --sidebar-border: 223 29% 16%;
+    --sidebar-ring: 199 93% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  }
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-spin {
+    animation: none;
+  }
+}
